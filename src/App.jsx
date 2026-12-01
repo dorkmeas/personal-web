@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, MapPin, Send, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, MapPin, Send, Sparkles, Linkedin } from "lucide-react";
 import Header from "./components/Header";
 import SectionHeading from "./components/SectionHeading";
 import ProjectCard from "./components/ProjectCard";
